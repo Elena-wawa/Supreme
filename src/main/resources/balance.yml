@@ -64,6 +64,7 @@ scores:
   SUPREME_CORE_WHEAT:                     10  # quarry/production resource core
   SUPREME_CORE_WITHER_ROSE:               10  # quarry/production resource core
   SUPREME_CORE_YELLOW:                    10  # quarry/production resource core
+  SUPREME_CORE_STAIRS:                    10  # quarry/production resource core
 
   # --- Resource: core-of ---
   SUPREME_CORE_OF_ALLOY:                  18  # tier resource-core (crafting hub)
