@@ -4,6 +4,7 @@ import com.github.relativobr.supreme.util.CompatUtils;
 import com.github.relativobr.supreme.util.MaterialCompat;
 import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
 import com.github.relativobr.supreme.Supreme;
+import com.github.relativobr.supreme.resource.core.SupremeCoreAlloy;
 import com.github.relativobr.supreme.generic.machine.SimpleItemContainerMachine;
 import com.github.relativobr.supreme.generic.recipe.AbstractItemRecipe;
 import com.github.relativobr.supreme.generic.recipe.InventoryRecipe;
@@ -57,10 +58,10 @@ public class TechGenerator extends SimpleItemContainerMachine implements Radioac
 
   public static final ItemStack[] RECIPE_TECH_GENERATOR = {SupremeComponents.INDUCTIVE_MACHINE.item(),
       SupremeComponents.SYNTHETIC_RUBY.item(), SupremeComponents.INDUCTIVE_MACHINE.item(),
-      SlimefunItems.REINFORCED_ALLOY_INGOT.item(),
-      new ItemStack(MaterialCompat.safe(XMaterial.LOOM)), SlimefunItems.REINFORCED_ALLOY_INGOT.item(),
+      SlimefunItems.BLANK_RUNE.item(),
+      new ItemStack(MaterialCompat.safe(XMaterial.LOOM)), SlimefunItems.ENDER_RUNE.item(),
       SupremeComponents.CARRIAGE_MACHINE.item(),
-      SlimefunItems.HEATING_COIL.item(), SupremeComponents.CARRIAGE_MACHINE.item()};
+      SupremeCoreAlloy.RESOURCE_CORE_NETHERITE.item(), SupremeComponents.CARRIAGE_MACHINE.item()};
 
   public static final List<AbstractItemRecipe> receitasParaProduzir = new ArrayList<>();
   private Map<Block, ItemStack> processing = new HashMap<>();
