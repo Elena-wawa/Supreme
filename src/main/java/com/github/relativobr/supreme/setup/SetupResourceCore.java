@@ -177,6 +177,9 @@ public class SetupResourceCore {
     registerCoreFabricator(SupremeCoreAlloy.RESOURCE_CORE_NETHERITE,
         CustomCoreRecipe.getRecipe(SupremeCoreAlloy.RECIPE_RESOURCE_CORE_NETHERITE));
 
+    registerCoreFabricator(SupremeCoreBlock.RESOURCE_CORE_STAIRS,
+        CustomCoreRecipe.getRecipe(SupremeCoreBlock.RECIPE_RESOURCE_CORE_STAIRS));
+
   }
 
 }
