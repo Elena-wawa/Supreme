@@ -4,6 +4,7 @@ import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import org.bukkit.Material;
 import org.bukkit.inventory.ItemStack;
 
 @Data
@@ -14,30 +15,21 @@ public final class CustomCoreRecipe {
   private SlimefunItemStack material;
   private String name;
 
-  // why did we hardcode the recipe ingredients as bukkit materials
-  // this is so unbelievably stupid
-  //index 0,1,2
+  // index 0,1,2
   private ItemStack mainItem;
-  //index 3,4,5
+  // index 3,4,5
   private ItemStack secondItem;
-  //index 6,7,8
+  // index 6,7,8
   private ItemStack lastItem;
 
+  // --- ItemStack constructors (accepts SlimefunItemStack or vanilla ItemStack) ---
 
   public CustomCoreRecipe(SlimefunItemStack material, ItemStack mainItem) {
-    this.material = material;
-    this.name = material.getItemId();
-    this.mainItem = mainItem;
-    this.secondItem = mainItem;
-    this.lastItem = mainItem;
+    this(material, mainItem, mainItem, mainItem);
   }
 
   public CustomCoreRecipe(SlimefunItemStack material, ItemStack mainItem, ItemStack secondItem) {
-    this.material = material;
-    this.name = material.getItemId();
-    this.mainItem = mainItem;
-    this.secondItem = secondItem;
-    this.lastItem = mainItem;
+    this(material, mainItem, secondItem, mainItem);
   }
 
   public CustomCoreRecipe(SlimefunItemStack material, ItemStack mainItem, ItemStack secondItem,
@@ -49,41 +41,37 @@ public final class CustomCoreRecipe {
     this.lastItem = lastItem;
   }
 
-  public CustomCoreRecipe(SlimefunItemStack material, org.bukkit.Material mainItem) {
-    this(material, new ItemStack(mainItem, 1));
+  // --- Material constructors (keeps backward compatibility) ---
+
+  public CustomCoreRecipe(SlimefunItemStack material, Material mainItem) {
+    this(material, new ItemStack(mainItem));
   }
 
-  public CustomCoreRecipe(SlimefunItemStack material, org.bukkit.Material mainItem,
-      org.bukkit.Material secondItem) {
-    this(material, new ItemStack(mainItem, 1), new ItemStack(secondItem, 1));
+  public CustomCoreRecipe(SlimefunItemStack material, Material mainItem, Material secondItem) {
+    this(material, new ItemStack(mainItem), new ItemStack(secondItem));
   }
 
-  public CustomCoreRecipe(SlimefunItemStack material, org.bukkit.Material mainItem,
-      org.bukkit.Material secondItem, org.bukkit.Material lastItem) {
-    this(material, new ItemStack(mainItem, 1), new ItemStack(secondItem, 1), new ItemStack(lastItem, 1));
-  }
-
-  private static ItemStack asMaxStack(ItemStack item) {
-    if (item == null) {
-      return null;
-    }
-    ItemStack clone = item.clone();
-    clone.setAmount(clone.getType().getMaxStackSize());
-    return clone;
+  public CustomCoreRecipe(SlimefunItemStack material, Material mainItem, Material secondItem,
+      Material lastItem) {
+    this(material, new ItemStack(mainItem), new ItemStack(secondItem), new ItemStack(lastItem));
   }
 
   public static ItemStack[] getRecipe(CustomCoreRecipe customCoreRecipe) {
+    ItemStack main = asMaxStack(customCoreRecipe.getMainItem());
+    ItemStack second = asMaxStack(customCoreRecipe.getSecondItem());
+    ItemStack last = asMaxStack(customCoreRecipe.getLastItem());
+
     return new ItemStack[]{
-        asMaxStack(customCoreRecipe.getMainItem()),
-        asMaxStack(customCoreRecipe.getMainItem()),
-        asMaxStack(customCoreRecipe.getMainItem()),
-        asMaxStack(customCoreRecipe.getSecondItem()),
-        asMaxStack(customCoreRecipe.getSecondItem()),
-        asMaxStack(customCoreRecipe.getSecondItem()),
-        asMaxStack(customCoreRecipe.getLastItem()),
-        asMaxStack(customCoreRecipe.getLastItem()),
-        asMaxStack(customCoreRecipe.getLastItem())
+        main.clone(), main.clone(), main.clone(),
+        second.clone(), second.clone(), second.clone(),
+        last.clone(), last.clone(), last.clone()
     };
+  }
+
+  private static ItemStack asMaxStack(ItemStack item) {
+    ItemStack copy = item.clone();
+    copy.setAmount(copy.getMaxStackSize());
+    return copy;
   }
 
   public static SlimefunItemStack getOutput(CustomCoreRecipe customCoreRecipe) {
