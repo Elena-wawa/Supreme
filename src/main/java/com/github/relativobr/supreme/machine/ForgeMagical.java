@@ -43,6 +43,8 @@ public class ForgeMagical extends SimpleItemWithLargeContainerMachine {
       new ItemStack(MaterialCompat.safe(XMaterial.COBBLESTONE), 32), new ItemStack(MaterialCompat.safe(XMaterial.GRAVEL), 32));
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_SAND = new AbstractItemRecipe(
       new ItemStack(MaterialCompat.safe(XMaterial.GRAVEL), 32), new ItemStack(MaterialCompat.safe(XMaterial.SAND), 16));
+  public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_DIRT = new AbstractItemRecipe(
+      new ItemStack(MaterialCompat.safe(XMaterial.DIORITE), 64), new ItemStack(MaterialCompat.safe(XMaterial.DIRT), 64));
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_SOUL_SAND = new AbstractItemRecipe(
       new ItemStack(MaterialCompat.safe(XMaterial.SAND), 32), new ItemStack(MaterialCompat.safe(XMaterial.SOUL_SAND), 16));
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_QUARTZ = new AbstractItemRecipe(
@@ -153,6 +155,7 @@ public class ForgeMagical extends SimpleItemWithLargeContainerMachine {
     list.add(RECIPE_FORGE_MAGICAL_STEEL_PLATE);
     list.add(RECIPE_FORGE_MAGICAL_REINFORCED_PLATE);
     list.add(RECIPE_FORGE_MAGICAL_ANCIENT_RUNE_FIRE);
+    list.add(RECIPE_FORGE_MAGICAL_DIRT);
     return list;
   }
 
