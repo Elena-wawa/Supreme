@@ -1125,224 +1125,231 @@ SUPREME_CONVEYANCE_MACHINE:
     - "&7&oAdvanced Components"
 
 SUPREME_CORE_ACACIA_LOG:
-  name: "&aSupreme Acacia"
+  name: "&6Supreme &aAcacia"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of acacia"
 
 SUPREME_CORE_ANDESITE:
-  name: "&aSupreme Andesite"
+  name: "&6Supreme &aAndesite"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of andesite"
 
 SUPREME_CORE_APPLE:
-  name: "&aSupreme Apple"
+  name: "&6Supreme &aApple"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of apple"
 
 SUPREME_CORE_BEEF:
-  name: "&aSupreme Beef"
+  name: "&6Supreme &aBeef"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of beef"
 
 SUPREME_CORE_BEETROOT:
-  name: "&aSupreme Beetroot"
+  name: "&6Supreme &aBeetroot"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of beetroot"
 
 SUPREME_CORE_BIRCH_LOG:
-  name: "&aSupreme Birch"
+  name: "&6Supreme &aBirch"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of birch"
 
 SUPREME_CORE_BLACK:
-  name: "&aSupreme Black"
+  name: "&6Supreme &aBlack"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of black"
 
 SUPREME_CORE_BLUE:
-  name: "&aSupreme Blue"
+  name: "&6Supreme &aBlue"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of blue"
 
+SUPREME_CORE_STAIRS:
+  name: "&6Supreme &aStone Brick Stairs"
+  type:
+    - "&7&oCore Components"
+  description:
+    - "&7Godly Stairs."
+
 SUPREME_CORE_CARROT:
-  name: "&aSupreme Carrot"
+  name: "&6Supreme &aCarrot"
   type:
     - "&7&oCore Components"
   description:
     - "&7A Supreme Carrot"
 
 SUPREME_CORE_CHICKEN:
-  name: "&aSupreme Chicken"
+  name: "&6Supreme &aChicken"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of chicken"
 
 SUPREME_CORE_CLAY:
-  name: "&aSupreme Clay"
+  name: "&6Supreme &aClay"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of clay"
 
 SUPREME_CORE_COAL:
-  name: "&aSupreme Coal"
+  name: "&6Supreme &aCoal"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of coal"
 
 SUPREME_CORE_COD:
-  name: "&aSupreme Cod"
+  name: "&6Supreme &aCod"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of cod"
 
 SUPREME_CORE_CRIMSON_STEM:
-  name: "&aSupreme Crimson"
+  name: "&6Supreme &aCrimson"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of crimson"
 
 SUPREME_CORE_CYAN:
-  name: "&aSupreme Cyan"
+  name: "&6Supreme &aCyan"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of cyan"
 
 SUPREME_CORE_DARK_OAK_LOG:
-  name: "&aSupreme Dark Oak"
+  name: "&6Supreme &aDark Oak"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of dark oak"
 
 SUPREME_CORE_DIAMOND:
-  name: "&aSupreme Diamond"
+  name: "&6Supreme &aDiamond"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of diamond"
 
 SUPREME_CORE_DIORITE:
-  name: "&aSupreme Diorite"
+  name: "&6Supreme &aDiorite"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of diorite"
 
 SUPREME_CORE_EMERALD:
-  name: "&aSupreme Emerald"
+  name: "&6Supreme &aEmerald"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of emerald"
 
 SUPREME_CORE_ENDSTONE:
-  name: "&aSupreme Endstone"
+  name: "&6Supreme &aEndstone"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of endstone"
 
 SUPREME_CORE_GOLD:
-  name: "&aSupreme Gold"
+  name: "&6Supreme &aGold"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of gold"
 
 SUPREME_CORE_GRANITE:
-  name: "&aSupreme Granite"
+  name: "&6Supreme &aGranite"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of granite"
 
 SUPREME_CORE_GRAVEL:
-  name: "&aSupreme Gravel"
+  name: "&6Supreme &aGravel"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of gravel"
 
 SUPREME_CORE_GRAY:
-  name: "&aSupreme Gray"
+  name: "&6Supreme &aGray"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of gray"
 
 SUPREME_CORE_GREEN:
-  name: "&aSupreme Green"
+  name: "&6Supreme &aGreen"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of green"
 
 SUPREME_CORE_IRON:
-  name: "&aSupreme Iron"
+  name: "&6Supreme &aIron"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of iron"
 
 SUPREME_CORE_JUNGLE_LOG:
-  name: "&aSupreme Jungle Wood"
+  name: "&6Supreme &aJungle Wood"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of jungle wood"
 
 SUPREME_CORE_LAPIS:
-  name: "&aSupreme Lapis"
+  name: "&6Supreme &aLapis"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of lapis"
 
 SUPREME_CORE_MELON:
-  name: "&aSupreme Melon"
+  name: "&6Supreme &aMelon"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of melon"
 
 SUPREME_CORE_MUTTON:
-  name: "&aSupreme Mutton"
+  name: "&6Supreme &aMutton"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of mutton"
 
 SUPREME_CORE_NETHERITE:
-  name: "&aSupreme Netherite"
+  name: "&6Supreme &aNetherite"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of netherite"
 
 SUPREME_CORE_OAK_LOG:
-  name: "&aSupreme Oak"
+  name: "&6Supreme &aOak"
   type:
     - "&7&oCore Components"
   description:
@@ -1397,154 +1404,154 @@ SUPREME_CORE_OF_NATURE:
     - "&7that have been collected around the world."
 
 SUPREME_CORE_PINK:
-  name: "&aSupreme Pink"
+  name: "&6Supreme &aPink"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of pink"
 
 SUPREME_CORE_PORKCHOP:
-  name: "&aSupreme Bacon"
+  name: "&6Supreme &aBacon"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of bacon"
 
 SUPREME_CORE_POTATO:
-  name: "&aSupreme Potato"
+  name: "&6Supreme &aPotato"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of potato"
 
 SUPREME_CORE_PUMPKIN:
-  name: "&aSupreme Pumpkin"
+  name: "&6Supreme &aPumpkin"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of pumpkin"
 
 SUPREME_CORE_PURPLE:
-  name: "&aSupreme Purple"
+  name: "&6Supreme &aPurple"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of purple"
 
 SUPREME_CORE_QUARTZ:
-  name: "&aSupreme Quartz"
+  name: "&6Supreme &aQuartz"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of quartz"
 
 SUPREME_CORE_RED:
-  name: "&aSupreme Red"
+  name: "&6Supreme &aRed"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of red"
 
 SUPREME_CORE_REDSTONE:
-  name: "&aSupreme Redstone"
+  name: "&6Supreme &aRedstone"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of redstone"
 
 SUPREME_CORE_SALMON:
-  name: "&aSupreme Salmon"
+  name: "&6Supreme &aSalmon"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of salmon"
 
 SUPREME_CORE_SAND:
-  name: "&aSupreme Sand"
+  name: "&6Supreme &aSand"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of sand"
 
 SUPREME_CORE_SNOW:
-  name: "&aSupreme Snow"
+  name: "&6Supreme &aSnow"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of snow"
 
 SUPREME_CORE_SPIDER_EYE:
-  name: "&aSupreme Spider Eye"
+  name: "&6Supreme &aSpider Eye"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of spider eyes"
 
 SUPREME_CORE_SPRUCE_LOG:
-  name: "&aSupreme Spruce"
+  name: "&6Supreme &aSpruce"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of spruce"
 
 SUPREME_CORE_STONE:
-  name: "&aSupreme Cobblestone"
+  name: "&6Supreme &aCobblestone"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of cobblestone"
 
 SUPREME_CORE_STRING:
-  name: "&aSupreme Lead"
+  name: "&6Supreme &aLead"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of lead"
 
 SUPREME_CORE_SUGAR_CANE:
-  name: "&aSupreme Sugar Cane"
+  name: "&6Supreme &aSugar Cane"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of sugar cane"
 
 SUPREME_CORE_SWEET_BERRIES:
-  name: "&aSupreme Berries"
+  name: "&6Supreme &aBerries"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of berries"
 
 SUPREME_CORE_TEAR:
-  name: "&aSupreme Tear"
+  name: "&6Supreme &aTear"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of tears"
 
 SUPREME_CORE_WARPED_STEM:
-  name: "&aSupreme Warped Wood"
+  name: "&6Supreme &aWarped Wood"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of warped wood"
 
 SUPREME_CORE_WHEAT:
-  name: "&aSupreme Wheat"
+  name: "&6Supreme &aWheat"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of wheat"
 
 SUPREME_CORE_WITHER_ROSE:
-  name: "&aSupreme Wither Rose"
+  name: "&6Supreme &aWither Rose"
   type:
     - "&7&oCore Components"
   description:
     - "&7The supreme form of rose"
 
 SUPREME_CORE_YELLOW:
-  name: "&aSupreme Yellow"
+  name: "&6Supreme &aYellow"
   type:
     - "&7&oCore Components"
   description:
